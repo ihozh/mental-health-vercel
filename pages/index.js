@@ -415,6 +415,10 @@ export default function Home() {
           <img src="/ull.png" alt="ULL Logo" className="ack-logo" />
           <img src="/nsf.png" alt="NSF Logo" className="ack-logo" />
         </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 32, alignItems: 'center', justifyContent: 'center', marginTop: 10 }}>
+          <img src="/fsc.png" alt="Farmingdale State College Logo" className="ack-logo" style={{ height: 110 }} />
+          <img src="/suny.png" alt="SUNY Logo" className="ack-logo" />
+        </div>
         <div style={{ display: 'flex', gap: 32, alignItems: 'center', justifyContent: 'center', marginTop: 10 }}>
           <img src="/UN.jpg" alt="United Nations Logo" className="ack-logo" />
         </div>
