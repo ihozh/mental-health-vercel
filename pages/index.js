@@ -121,8 +121,8 @@ export default function Home() {
             </span>
           </div>
         </div>
-        <div><b>Affiliation:</b> Informatics Research Institute, University of Louisiana at Lafayette</div>
-        <div><b>Contact:</b> <a href="mailto:yihe.zhang@louisiana.edu">yihe.zhang@louisiana.edu</a></div>
+        <div><b>Affiliation:</b> Farmingdale State College-SUNY</div>
+        <div><b>Contact:</b> <a href="mailto:zhangy@farmingdale.edu">zhangy@farmingdale.edu</a></div>
       </section>
       <section style={{ marginBottom: 32 }}>
         <span>Last Updated: {new Date(stats.now).toLocaleString()}</span>
