@@ -39,6 +39,9 @@ export default function Publication() {
               <a href="https://arxiv.org/abs/2602.00353" target="_blank" rel="noopener noreferrer" style={{ fontSize: 14, color: '#1976d2', textDecoration: 'none' }}>
                 Paper (arXiv)
               </a>
+              <a href="https://ieeexplore.ieee.org/document/11476505" target="_blank" rel="noopener noreferrer" style={{ fontSize: 14, color: '#1976d2', textDecoration: 'none' }}>
+                Paper (IEEE Xplore)
+              </a>
             </div>
           </div>
         </div>
